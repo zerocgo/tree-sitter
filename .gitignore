@@ -1,0 +1,17 @@
+.devenv*
+.direnv/
+.pre-commit-config.yaml
+build/
+libs/
+lang/*/libs/
+embed_*_*.go
+lang/*/embed_*_*.go
+*.so
+*.so.gz
+*.dylib
+*.dylib.gz
+*.dll
+*.dll.gz
+*.obj
+*.exp
+*.lib

@@ -1,0 +1,248 @@
+[
+  {
+    "pkg": "bash",
+    "repo": "tree-sitter/tree-sitter-bash",
+    "ref": "v0.25.1",
+    "sample": "#!/usr/bin/env bash\nfor x in a b; do echo \"$x\"; done\n"
+  },
+  {
+    "pkg": "c",
+    "repo": "tree-sitter/tree-sitter-c",
+    "ref": "v0.24.2",
+    "sample": "int add(int a, int b) { return a + b; }\n"
+  },
+  {
+    "pkg": "cmake",
+    "repo": "uyha/tree-sitter-cmake",
+    "ref": "v0.7.6",
+    "sample": "cmake_minimum_required(VERSION 3.20)\nproject(demo)\n"
+  },
+  {
+    "pkg": "cpp",
+    "repo": "tree-sitter/tree-sitter-cpp",
+    "ref": "v0.23.4",
+    "sample": "template<typename T> T add(T a, T b) { return a + b; }\n"
+  },
+  {
+    "pkg": "csharp",
+    "name": "c_sharp",
+    "repo": "tree-sitter/tree-sitter-c-sharp",
+    "ref": "v0.24.0",
+    "sample": "public class App { public int Add(int a, int b) => a + b; }\n"
+  },
+  {
+    "pkg": "css",
+    "repo": "tree-sitter/tree-sitter-css",
+    "ref": "v0.25.0",
+    "sample": ".btn { color: #3b82f6; padding: 8px 12px; }\n"
+  },
+  {
+    "pkg": "diff",
+    "repo": "tree-sitter-grammars/tree-sitter-diff",
+    "ref": "v0.2.0",
+    "sample": "--- a/file.txt\n+++ b/file.txt\n@@ -1 +1 @@\n-old\n+new\n"
+  },
+  {
+    "pkg": "dockerfile",
+    "repo": "camdencheek/tree-sitter-dockerfile",
+    "ref": "v0.2.0",
+    "sample": "FROM alpine:3.20\nRUN echo hello\n"
+  },
+  {
+    "pkg": "elixir",
+    "repo": "elixir-lang/tree-sitter-elixir",
+    "ref": "v0.3.5",
+    "sample": "defmodule Math do\n  def add(a, b), do: a + b\nend\n"
+  },
+  {
+    "pkg": "erlang",
+    "repo": "WhatsApp/tree-sitter-erlang",
+    "ref": "0.22.0",
+    "sample": "-module(math).\nadd(A, B) -> A + B.\n"
+  },
+  {
+    "pkg": "glsl",
+    "repo": "tree-sitter-grammars/tree-sitter-glsl",
+    "ref": "v0.2.0",
+    "sample": "vec4 main_color(vec2 uv) { return vec4(uv, 0.0, 1.0); }\n"
+  },
+  {
+    "pkg": "golang",
+    "name": "go",
+    "repo": "tree-sitter/tree-sitter-go",
+    "ref": "v0.25.0",
+    "sample": "package main\nfunc add(a, b int) int { return a + b }\n"
+  },
+  {
+    "pkg": "haskell",
+    "repo": "tree-sitter/tree-sitter-haskell",
+    "ref": "v0.24.1",
+    "sample": "add :: Int -> Int -> Int\nadd a b = a + b\n"
+  },
+  {
+    "pkg": "hcl",
+    "repo": "tree-sitter-grammars/tree-sitter-hcl",
+    "ref": "v1.2.0",
+    "sample": "resource \"aws_s3_bucket\" \"b\" {\n  bucket = \"demo\"\n}\n"
+  },
+  {
+    "pkg": "html",
+    "repo": "tree-sitter/tree-sitter-html",
+    "ref": "v0.23.2",
+    "sample": "<!doctype html><html><body><p class=\"lead\">Hi</p></body></html>\n"
+  },
+  {
+    "pkg": "java",
+    "repo": "tree-sitter/tree-sitter-java",
+    "ref": "v0.23.5",
+    "sample": "class App { int add(int a, int b) { return a + b; } }\n"
+  },
+  {
+    "pkg": "javascript",
+    "repo": "tree-sitter/tree-sitter-javascript",
+    "ref": "v0.25.0",
+    "sample": "export const add = (a, b) => a + b;\n"
+  },
+  {
+    "pkg": "json",
+    "repo": "tree-sitter/tree-sitter-json",
+    "ref": "v0.24.8",
+    "sample": "{\"name\": \"zerocgo\", \"count\": 39, \"ok\": true}\n"
+  },
+  {
+    "pkg": "kotlin",
+    "repo": "fwcd/tree-sitter-kotlin",
+    "ref": "0.3.8",
+    "sample": "fun add(a: Int, b: Int): Int = a + b\n"
+  },
+  {
+    "pkg": "lua",
+    "repo": "tree-sitter-grammars/tree-sitter-lua",
+    "ref": "v0.5.0",
+    "sample": "local function add(a, b) return a + b end\n"
+  },
+  {
+    "pkg": "make",
+    "repo": "tree-sitter-grammars/tree-sitter-make",
+    "ref": "v1.1.1",
+    "sample": "all:\n\techo hello\n"
+  },
+  {
+    "pkg": "markdown",
+    "repo": "tree-sitter-grammars/tree-sitter-markdown",
+    "ref": "v0.5.4",
+    "subdir": "tree-sitter-markdown",
+    "highlights": "tree-sitter-markdown/queries/highlights.scm",
+    "sample": "# Title\n\nSome **bold** text and `code`.\n"
+  },
+  {
+    "pkg": "markdown_inline",
+    "repo": "tree-sitter-grammars/tree-sitter-markdown",
+    "ref": "v0.5.4",
+    "subdir": "tree-sitter-markdown-inline",
+    "highlights": "tree-sitter-markdown-inline/queries/highlights.scm",
+    "sample": "Some **bold** and `code` and [link](https://example.com)\n"
+  },
+  {
+    "pkg": "nix",
+    "repo": "nix-community/tree-sitter-nix",
+    "ref": "v0.3.0",
+    "sample": "{ pkgs }: pkgs.hello\n"
+  },
+  {
+    "pkg": "ocaml",
+    "repo": "tree-sitter/tree-sitter-ocaml",
+    "ref": "v0.26.0",
+    "subdir": "grammars/ocaml",
+    "sample": "let add a b = a + b\n"
+  },
+  {
+    "pkg": "php",
+    "repo": "tree-sitter/tree-sitter-php",
+    "ref": "v0.25.2",
+    "subdir": "php",
+    "sample": "<?php function add(int $a, int $b): int { return $a + $b; }\n"
+  },
+  {
+    "pkg": "python",
+    "repo": "tree-sitter/tree-sitter-python",
+    "ref": "v0.25.0",
+    "sample": "def add(a: int, b: int) -> int:\n    return a + b\n"
+  },
+  {
+    "pkg": "regex",
+    "repo": "tree-sitter/tree-sitter-regex",
+    "ref": "v0.25.0",
+    "sample": "^[a-zA-Z_][a-zA-Z0-9_]*$"
+  },
+  {
+    "pkg": "ruby",
+    "repo": "tree-sitter/tree-sitter-ruby",
+    "ref": "v0.23.1",
+    "sample": "def add(a, b)\n  a + b\nend\n"
+  },
+  {
+    "pkg": "rust",
+    "repo": "tree-sitter/tree-sitter-rust",
+    "ref": "v0.24.2",
+    "sample": "pub fn add(a: i32, b: i32) -> i32 { a + b }\n"
+  },
+  {
+    "pkg": "scala",
+    "repo": "tree-sitter/tree-sitter-scala",
+    "ref": "v0.26.14",
+    "sample": "object Math { def add(a: Int, b: Int): Int = a + b }\n"
+  },
+  {
+    "pkg": "scss",
+    "repo": "tree-sitter-grammars/tree-sitter-scss",
+    "ref": "v1.0.0",
+    "sample": "$primary: #3b82f6;\n.btn { color: $primary; }\n"
+  },
+  {
+    "pkg": "svelte",
+    "repo": "tree-sitter-grammars/tree-sitter-svelte",
+    "ref": "v1.0.2",
+    "sample": "<script>let count = 0;</script><button>{count}</button>\n"
+  },
+  {
+    "pkg": "toml",
+    "repo": "tree-sitter-grammars/tree-sitter-toml",
+    "ref": "v0.7.0",
+    "sample": "[package]\nname = \"zerocgo\"\nversion = \"0.1.0\"\n"
+  },
+  {
+    "pkg": "tsx",
+    "repo": "tree-sitter/tree-sitter-typescript",
+    "ref": "v0.23.2",
+    "subdir": "tsx",
+    "sample": "export const App = () => <div className=\"ok\">hello</div>;\n"
+  },
+  {
+    "pkg": "typescript",
+    "repo": "tree-sitter/tree-sitter-typescript",
+    "ref": "v0.23.2",
+    "subdir": "typescript",
+    "sample": "export function add(a: number, b: number): number { return a + b; }\n"
+  },
+  {
+    "pkg": "xml",
+    "repo": "tree-sitter-grammars/tree-sitter-xml",
+    "ref": "v0.7.0",
+    "subdir": "xml",
+    "highlights": "queries/xml/highlights.scm",
+    "sample": "<?xml version=\"1.0\"?><root><item id=\"1\">ok</item></root>\n"
+  },
+  {
+    "pkg": "yaml",
+    "repo": "tree-sitter-grammars/tree-sitter-yaml",
+    "ref": "v0.7.2",
+    "sample": "name: zerocgo\ncount: 39\nenabled: true\n"
+  },
+  {
+    "pkg": "zig",
+    "repo": "tree-sitter-grammars/tree-sitter-zig",
+    "ref": "v1.1.2",
+    "sample": "pub fn add(a: i32, b: i32) i32 { return a + b; }\n"
+  }
+]
