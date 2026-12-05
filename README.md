@@ -52,7 +52,7 @@ func main() {
 
 #### Languages
 
-39 built-in grammars under `lang/*`: `bash`, `c`, `cmake`, `cpp`, `csharp`, `css`, `diff`, `dockerfile`, `elixir`, `erlang`, `glsl`, `golang`, `haskell`, `hcl`, `html`, `java`, `javascript`, `json`, `kotlin`, `lua`, `make`, `markdown`, `markdown_inline`, `nix`, `ocaml`, `php`, `python`, `regex`, `ruby`, `rust`, `scala`, `scss`, `svelte`, `toml`, `tsx`, `typescript`, `xml`, `yaml`, `zig`.
+Built-in grammars live under [`lang/`](lang/) (defined in [`grammars.json`](grammars.json)).
 
 Use `treesitter.LoadLanguageFile(path, "tree_sitter_<name>")` to load external grammars, or build with `-tags treesitter_noembed` to load libraries from `ZEROCGO_TREESITTER_LIB` and `ZEROCGO_TREESITTER_GRAMMAR_DIR`.
 
