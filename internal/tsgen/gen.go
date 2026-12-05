@@ -264,7 +264,7 @@ func runCheck(root string, grammars []Grammar) error {
 		gotLang, err := os.ReadFile(langPath)
 		if err != nil {
 			errs = append(errs, fmt.Sprintf("missing %s", langPath))
-		} else if !bytes.Equal(gotLang, wantLang) {
+		} else if !bytes.Equal(normalizeLF(gotLang), wantLang) {
 			errs = append(errs, fmt.Sprintf("out of date: lang/%s/lang.go", g.Pkg))
 		}
 
@@ -293,7 +293,7 @@ func runCheck(root string, grammars []Grammar) error {
 	gotTest, err := os.ReadFile(filepath.Join(root, "languages_test.go"))
 	if err != nil {
 		errs = append(errs, "missing languages_test.go")
-	} else if !bytes.Equal(gotTest, wantTest) {
+	} else if !bytes.Equal(normalizeLF(gotTest), wantTest) {
 		errs = append(errs, "out of date: languages_test.go")
 	}
 
@@ -301,6 +301,10 @@ func runCheck(root string, grammars []Grammar) error {
 		return fmt.Errorf("generated files out of sync (run `just sync-langs`):\n  - %s", strings.Join(errs, "\n  - "))
 	}
 	return nil
+}
+
+func normalizeLF(b []byte) []byte {
+	return bytes.ReplaceAll(b, []byte("\r\n"), []byte("\n"))
 }
 
 func writeFileIfChanged(path string, content []byte) error {
