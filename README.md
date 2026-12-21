@@ -1,4 +1,4 @@
-### tree-sitter
+## tree-sitter
 
 [![CI](https://github.com/zerocgo/tree-sitter/actions/workflows/ci.yml/badge.svg)](https://github.com/zerocgo/tree-sitter/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/zerocgo/tree-sitter.svg)](https://pkg.go.dev/github.com/zerocgo/tree-sitter)
@@ -7,7 +7,7 @@ Zero-`cgo` Go bindings for [`tree-sitter`](https://github.com/tree-sitter/tree-s
 
 Incremental parsing, AST traversal, S-expression queries, and batch syntax highlighting with `CGO_ENABLED=0` across 64-bit `linux`, `darwin`, and `windows` (`amd64` and `arm64`).
 
-#### Usage
+### Usage
 
 ```sh
 go get github.com/zerocgo/tree-sitter
@@ -50,7 +50,7 @@ func main() {
 }
 ```
 
-#### Languages
+### Languages
 
 Built-in grammars live under [`lang/`](lang/) (defined in [`grammars.json`](grammars.json)).
 
@@ -58,7 +58,7 @@ Use `treesitter.LoadLanguageFile(path, "tree_sitter_<name>")` to load external g
 
 Need another language? Issues and PRs adding grammars to [`grammars.json`](grammars.json) are welcome.
 
-#### Performance
+### Performance
 
 Measured on `linux/amd64` (AMD Ryzen 7 PRO 8840HS, Go 1.27 `CGO_ENABLED=0`) against native C `tree-sitter v0.27.2` (`gcc -O3`):
 
@@ -72,4 +72,6 @@ Measured on `linux/amd64` (AMD Ryzen 7 PRO 8840HS, Go 1.27 `CGO_ENABLED=0`) agai
 
 ### License
 
-[MIT](LICENSE). Made by [Ray](https://github.com/so1ve) & [Ekesti Labs](https://github.com/ekesti) with ♥️
+Copyright © 2026 [Ray](https://github.com/so1ve) ([Ekesti Labs](https://github.com/ekesti))
+
+`tree-sitter` is licensed under the [MIT License](LICENSE).

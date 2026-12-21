@@ -1,6 +1,6 @@
 package treesitter
 
-//go:generate go run github.com/ekesti/c0/cmd/c0 -targets linux/amd64,linux/arm64,darwin/amd64,darwin/arm64,windows/amd64,windows/arm64
+//go:generate go run ekesti.dev/c0/cmd/c0 -targets linux/amd64,linux/arm64,darwin/amd64,darwin/arm64,windows/amd64,windows/arm64
 
 import (
 	"fmt"
